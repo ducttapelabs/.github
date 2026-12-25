@@ -1,6 +1,6 @@
 Duct Tape Dept if it was only AI
 
-At DTD Labs we figured why not go full haywire on the AI stuff and have well alot of AI.
+At DTD Labs we figured why not go full haywire on the AI stuff and have more AI than your average guy can handle.
 
 Here you will find similar projects to our non-AI side just with AI.
 
